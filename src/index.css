@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent: #818cf8;
+  --accent-strong: #4c4fd1;
+  --accent-soft: #b4bcfb;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.neon-edge {
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+.neon-edge:hover {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 1px var(--accent), 0 0 22px -4px var(--accent);
+}
